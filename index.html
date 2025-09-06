@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estudo de Caso: VILLA SAD BEER - Walter Ribes</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #111827; /* Grafite Profundo */
+            color: #F3F4F6; /* Cinza Claro */
+        }
+        .text-gradient {
+            background: linear-gradient(to right, #3b82f6, #60a5fa);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .glassmorphism {
+            background: rgba(17, 24, 39, 0.6);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid rgba(55, 65, 81, 0.3);
+        }
+        /* Estilo para a animação do modal */
+        .modal-content {
+            animation: zoom 0.3s ease-out;
+        }
+        @keyframes zoom {
+            from {transform: scale(0.9)}
+            to {transform: scale(1)}
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- CABEÇALHO E NAVEGAÇÃO -->
+    <header class="bg-gray-900/80 backdrop-blur-sm sticky top-0 left-0 right-0 z-40">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="https://walterribes.netlify.app/#" class="text-lg font-bold text-gray-300 hover:text-blue-500 transition-colors duration-300">← Voltar</a>
+            <a href="https://wa.me/5561996391934" target="_blank" rel="noopener noreferrer" class="bg-blue-600 hover:bg-blue-700 text-white font-medium py-2 px-4 rounded-lg transition-transform duration-300 hover:scale-105">Contato</a>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-6 py-12 md:py-20">
+
+        <!-- TÍTULO E LOGO -->
+        <section class="text-center pt-12 mb-16">
+            <div class="flex justify-center mb-6">
+                 <div class="w-32 h-32 md:w-40 md:h-40 rounded-full border-4 border-gray-700 overflow-hidden"
+                      style="background-image: url('https://i.ibb.co/Gf42zXZs/PERFIL.png'); background-size: contain; background-position: center; background-repeat: no-repeat; background-color: #000;">
+                </div>
+            </div>
+            <p class="text-sm font-bold text-blue-400 tracking-widest uppercase">Estudo de Caso</p>
+            <h1 class="text-4xl sm:text-5xl md:text-6xl font-extrabold text-white mt-4">VILLA SAD BEER</h1>
+        </section>
+
+        <!-- O DESAFIO -->
+        <section class="max-w-4xl mx-auto mb-16">
+            <h2 class="text-3xl font-bold text-white mb-4">O Desafio</h2>
+            <p class="text-lg text-gray-300 leading-relaxed">
+                A VILLA SAD BEER já possuía uma logo estabelecida, mas precisava de uma identidade visual coesa para seus produtos e de uma comunicação mais dinâmica nas redes sociais para engajar seu público. O principal desafio era criar materiais visuais e vídeos que conversassem com a marca e atraíssem a atenção em um mercado competitivo, mantendo a consistência e a qualidade.
+            </p>
+        </section>
+
+        <!-- MINHA SOLUÇÃO -->
+        <section class="max-w-4xl mx-auto mb-16">
+            <h2 class="text-3xl font-bold text-white mb-6">Minha Solução</h2>
+            
+            <div class="space-y-12">
+                <div>
+                    <h3 class="text-2xl font-semibold text-blue-400 mb-2">1. Identidade Visual para Produtos</h3>
+                    <p class="text-lg text-gray-300 leading-relaxed">
+                        O processo de criação do rótulo "Meu Santo" partiu de um briefing detalhado com o cliente para captar suas inspirações e preferências. O design foi estrategicamente desenvolvido para contar uma história, unindo elementos-chave:
+                        <br><br>
+                        A figura de <strong>Santo Antônio</strong> foi posicionada como elemento central, a pedido do cliente. Para criar uma conexão autêntica com a cidade, utilizei ao fundo uma ilustração da <strong>Igreja Matriz de Santo Antônio</strong>, um marco que celebra o fato da VILLA SAD BEER ser a primeira cervejaria de Santo Antônio do Descoberto. A paleta de cores, inspirada em referências do mercado, resultou em um visual que se destaca. O resultado é um rótulo que equilibra a história local, a visão do cliente e todos os requisitos legais de rotulagem.
+                    </p>
+                     <!-- GALERIA DE IMAGENS -->
+                    <div class="mt-8">
+                         <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                            <!-- Exemplo 1 -->
+                            <div class="bg-gray-800 rounded-lg p-4 text-center">
+                                <div class="bg-black h-80 rounded flex items-center justify-center mb-2 overflow-hidden">
+                                     <img id="rotuloImg" src="https://i.ibb.co/Gfb6dsc4/Meu-Santo.png" alt="Rótulo da cerveja Meu Santo" class="w-full h-full object-contain cursor-pointer hover:scale-105 transition-transform duration-300">
+                                </div>
+                                <p class="text-gray-400">Criação do rótulo da "CERVEJA DO MEU SANTO"</p>
+                            </div>
+                             <!-- Exemplo 2 -->
+                            <div class="bg-gray-800 rounded-lg p-4 text-center">
+                                <div class="bg-black h-80 rounded flex items-center justify-center mb-2 overflow-hidden">
+                                     <img id="reelImg" src="https://i.ibb.co/fG1J71wy/crie-a-sua-cerveja.jpg" alt="Reel e mockup da embalagem" class="w-full h-full object-contain cursor-pointer hover:scale-105 transition-transform duration-300">
+                                </div>
+                                <p class="text-gray-400">Chamada para investidores interessados em criar a sua própria cerveja.</p>
+                            </div>
+                         </div>
+                    </div>
+                </div>
+
+                <div>
+                    <h3 class="text-2xl font-semibold text-blue-400 mb-2">2. Edição de Vídeos para Redes Sociais</h3>
+                    <p class="text-lg text-gray-300 leading-relaxed">
+                        Para tornar a comunicação mais dinâmica, produzi e editei uma série de vídeos curtos (Reels) para o Instagram, focados em promover o conhecimento da marca e na apresentação da fábrica. Os vídeos foram pensados para serem informativos e de alto engajamento, mostrando os produtos, o ambiente e os processos de fabricação.
+                    </p>
+                    <!-- GALERIA DE VÍDEOS -->
+                    <div class="mt-8">
+                         <div class="grid grid-cols-1 sm:grid-cols-2 gap-8 justify-center">
+                            <!-- Video 1 -->
+                            <div class="bg-gray-800 rounded-lg p-4 text-center mx-auto" style="max-width: 270px;">
+                                <div class="rounded mb-2 overflow-hidden">
+                                     <script src="https://fast.wistia.com/player.js" async></script><script src="https://fast.wistia.com/embed/w8gix8wh6z.js" async type="module"></script><wistia-player media-id="w8gix8wh6z" aspect="0.5625" style="width: 100%; height: auto;"></wistia-player>
+                                </div>
+                                <p class="text-gray-400">Vídeo de curiosidade para Reels, unindo a garota propaganda da marca com imagens geradas por IA para criar um conteúdo cativante, finalizando com uma chamada para ação direta.</p>
+                            </div>
+                            <!-- Video 2 -->
+                            <div class="bg-gray-800 rounded-lg p-4 text-center mx-auto" style="max-width: 270px;">
+                                <div class="rounded mb-2 overflow-hidden">
+                                    <script src="https://fast.wistia.com/player.js" async></script><script src="https://fast.wistia.com/embed/mvp3ltjc03.js" async type="module"></script><wistia-player media-id="mvp3ltjc03" aspect="0.5625" style="width: 100%; height: auto;"></wistia-player>
+                                </div>
+                                <p class="text-gray-400">Vídeo informativo sobre o processo de limpeza das chopeiras, utilizando imagens autênticas da fábrica para reforçar a transparência e a qualidade da marca.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- RESULTADOS -->
+        <section class="max-w-4xl mx-auto mb-16">
+            <h2 class="text-3xl font-bold text-white mb-4">Resultados</h2>
+            <div class="bg-blue-900/30 border border-blue-700 text-blue-200 px-6 py-4 rounded-lg">
+                <p class="text-lg leading-relaxed">
+                    Este é um projeto que se encontra <strong class="font-semibold">atualmente em desenvolvimento</strong>. Os primeiros materiais visuais e vídeos já estão a ser implementados, com o objetivo de solidificar a presença digital da marca e aumentar o engajamento de forma contínua.
+                </p>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer class="bg-gray-900/60 glassmorphism border-t border-gray-800 mt-16">
+        <div class="container mx-auto px-6 py-6 text-center text-gray-400">
+            <p>&copy; 2024 Walter Ribes. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- O Modal/Pop-up da Imagem -->
+    <div id="imageModal" class="fixed hidden z-50 inset-0 w-full h-full overflow-auto bg-black bg-opacity-90 flex items-center justify-center transition-opacity duration-300">
+        <span id="closeModal" class="absolute top-5 right-8 text-white text-5xl font-bold hover:text-gray-400 cursor-pointer transition-colors duration-300">&times;</span>
+        <img class="modal-content max-w-[80%] max-h-[80vh] object-contain" id="modalImage">
+    </div>
+
+
+    <script>
+        // Lógica do Modal/Pop-up da Imagem
+        const modal = document.getElementById("imageModal");
+        const modalImg = document.getElementById("modalImage");
+        const closeModal = document.getElementById("closeModal");
+
+        // Função para abrir o modal com uma imagem específica
+        function openModal(imgElement) {
+            modal.classList.remove('hidden');
+            modalImg.src = imgElement.src;
+        }
+
+        // Adiciona evento de clique para a imagem do rótulo
+        document.getElementById("rotuloImg").onclick = function(){
+            openModal(this);
+        }
+
+        // Adiciona evento de clique para a imagem do reel
+        document.getElementById("reelImg").onclick = function(){
+            openModal(this);
+        }
+
+        // Evento para fechar o modal
+        closeModal.onclick = function() {
+          modal.classList.add('hidden');
+        }
+
+        // Fecha o modal se clicar fora da imagem
+        modal.onclick = function(event) {
+            if (event.target === modal) {
+                modal.classList.add('hidden');
+            }
+        }
+    </script>
+</body>
+</html>
+
